@@ -1,6 +1,7 @@
 Welcome to the intro-python-april-2019 wiki!
 
-Time we have is 10 – 5 
+Time we have is 10 – 5
+Broken up to  
 10:00 – 11:00 
 Break till 11:10 
 11:10 – 12:10 
