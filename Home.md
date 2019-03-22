@@ -10,14 +10,15 @@ Time we have is from 10am to 5pm and it is broken up to
 * 02:45 – 04:15  
 
 That gives us approximately two one-hour sessions and two hour and half sessions 
-1. First day  
-Morning
+# 1. First day  
+## Morning
 * Before lunch would be intro to what we are after and working in a console 
-* **Christina** will show python as a calculator, variables, strings, lists, dictionaries 
+### **Christina** 
+* will show python as a calculator, variables, strings, lists, dictionaries 
  
-Afternoon 
+## Afternoon 
 
-**Dusan**
+### **Dusan**
 
 * Even though there is a break it is a whole topic writing scripts concepts that will be explored conditionals, for loops, calling functions in general and on objects, conceptual there are objects, important packages, code blocks indenting (as part of conditionals, loops), dot notation 
 * Calling a function is usually tough it will take time 
@@ -27,11 +28,10 @@ Afternoon
 * If done in spider notes could be kept
 * There are jupyter notebooks available online for various tasks 
 
-2. Day two 
+# 2. Second day
+## Morning 
 
-Morning 
-
-**Dusan**
+### **Dusan**
 
 Before lunch would be basics of command line 1 hour and half 
 
@@ -64,9 +64,9 @@ Maybe kahoot, usually is done typing very slowly all together
   
 It will be a mix of Software carpentry workshops (sessions 2, 3, 4 and anything else that would be important and is not there)  
  
-Afternoon 
+## Afternoon 
 
-**Colby**
+### **Colby**
 
 2 – 3 hours of material 
 
