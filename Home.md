@@ -13,18 +13,18 @@ That gives us approximately two one-hour sessions and two hour and half sessions
 1. First day  
 Morning
 * Before lunch would be intro to what we are after and working in a console 
-* **Christina** showing them python as a calculator, variables, strings, lists, dictionaries 
+* **Christina** will show python as a calculator, variables, strings, lists, dictionaries 
  
 Afternoon 
 
 **Dusan**
 
-* Even though there is a break it is a whole topic writing scripts concepts they need conditionals, for loops, calling functions in general and on objects, conceptual there are objects, important packages, code blocks indenting (as part of conditionals, loops), dot notation 
+* Even though there is a break it is a whole topic writing scripts concepts that will be explored conditionals, for loops, calling functions in general and on objects, conceptual there are objects, important packages, code blocks indenting (as part of conditionals, loops), dot notation 
 * Calling a function is usually tough it will take time 
  
 * Overall basic bits of working in python 
 * Install anaconda 
-* If they do it in spider they can keep notes 
+* If done in spider notes could be kept
 * There are jupyter notebooks available online for various tasks 
 
 2. Day two 
@@ -51,11 +51,11 @@ Concepts to cover
 * mv 
 * cp 
 * rm 
-* Scare them 
+* Point out that rm is irreversible 
 * vi (there is a handout of vi) 
 * Wildcard matching 
 * Redirect and piping 
-* Windows users install gitbash 
+* Windows users install GitBash 
 * Day one created python script to run it in the morning of day two 
 
 Half hour run the script from yesterday, maybe installing the package, have an error what we can do 
