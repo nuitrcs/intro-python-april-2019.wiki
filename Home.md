@@ -15,12 +15,13 @@ That gives us approximately two one-hour sessions and two hour and half sessions
 * Before lunch would be intro to what we are after and working in a console 
 ### **Christina** 
 * will show python as a calculator, variables, strings, lists, dictionaries 
+* what a function is, calling functions on lists and strings, built-in functions
  
 ## Afternoon 
 
 ### **Dusan**
 
-* Even though there is a break it is a whole topic writing scripts concepts that will be explored conditionals, for loops, calling functions in general and on objects, conceptual there are objects, important packages, code blocks indenting (as part of conditionals, loops), dot notation 
+* Even though there is a break it is a whole topic writing scripts concepts that will be explored conditionals, for loops, reinforce calling functions in general and on objects, conceptual there are objects, important packages, code blocks indenting (as part of conditionals, loops), dot notation 
 * Calling a function is usually tough it will take time 
  
 * Overall basic bits of working in python 
