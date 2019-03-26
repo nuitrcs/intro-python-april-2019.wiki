@@ -14,8 +14,15 @@ That gives us approximately two one-hour sessions and two hour and half sessions
 ## Morning
 * Before lunch would be intro to what we are after and working in a console 
 ### **Christina** 
-* will show python as a calculator, variables, strings, lists, dictionaries 
+* python as a calculator
+* variables
+* strings
+* types
+* indexing
+* lists
+* dictionaries 
 * what a function is, calling functions on lists and strings, built-in functions
+* function chaining
  
 ## Afternoon 
 
@@ -32,6 +39,7 @@ Write a script
 * demonstrate functions pass by reference
 * calling functions with named arguments
 * objects with member variables (in addition to methods)
+* Python standard documentation
 
  
 # 2. Second day
