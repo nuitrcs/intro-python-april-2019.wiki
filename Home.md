@@ -26,7 +26,7 @@ Write a script
 * conditionals: if, and, or
 * for loops
 * indenting code blocks, in support of above
-* importing packages
+* importing packages (aliasing, from ___ import ___)
 * installing packages with pip
 * read and write a file
 * demonstrate functions pass by reference
