@@ -21,7 +21,7 @@ That gives us approximately two one-hour sessions and two hour and half sessions
 
 ### **Dusan**
 
-* Even though there is a break it is a whole topic writing scripts concepts that will be explored conditionals, for loops, reinforce calling functions in general and on objects, conceptual there are objects, important packages, code blocks indenting (as part of conditionals, loops), dot notation 
+* Even though there is a break it is a whole topic writing scripts concepts that will be explored conditionals (including and or), for loops, reinforce calling functions in general and on objects, conceptual there are objects, important packages, code blocks indenting (as part of conditionals, loops), dot notation 
 * Calling a function is usually tough it will take time 
  
 * Overall basic bits of working in python 
