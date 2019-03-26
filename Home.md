@@ -27,7 +27,9 @@ Write a script
 * for loops
 * indenting code blocks, in support of above
 * importing packages
+* installing packages with pip
 * read and write a file
+* demonstrate functions pass by reference
 
 Reinforce:
 * calling functions
