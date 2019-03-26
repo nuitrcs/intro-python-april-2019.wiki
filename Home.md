@@ -30,10 +30,8 @@ Write a script
 * installing packages with pip
 * read and write a file
 * demonstrate functions pass by reference
-
-Reinforce:
-* calling functions
-* idea of objects
+* calling functions with named arguments
+* objects with member variables (in addition to methods)
 
  
 # 2. Second day
