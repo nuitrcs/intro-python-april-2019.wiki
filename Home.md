@@ -21,14 +21,19 @@ That gives us approximately two one-hour sessions and two hour and half sessions
 
 ### **Dusan**
 
-* Even though there is a break it is a whole topic writing scripts concepts that will be explored conditionals (including and or), for loops, reinforce calling functions in general and on objects, conceptual there are objects, important packages, code blocks indenting (as part of conditionals, loops), dot notation 
-* Calling a function is usually tough it will take time 
- 
-* Overall basic bits of working in python 
-* Install anaconda 
-* If done in spider notes could be kept
-* There are jupyter notebooks available online for various tasks 
+Write a script
 
+* conditionals: if, and, or
+* for loops
+* indenting code blocks, in support of above
+* importing packages
+* read and write a file
+
+Reinforce:
+* calling functions
+* idea of objects
+
+ 
 # 2. Second day
 ## Morning 
 
@@ -69,13 +74,15 @@ It will be a mix of Software carpentry workshops (sessions 2, 3, 4 and anything 
 
 ### **Colby**
 
-2 – 3 hours of material 
+~3 hours of material 
 
-* Running csv file 
-* Subsetting data 
+Using Jupyter notebooks
+
+* Importing csv file 
+* Subsetting data (rows and columns)
 * Getting basic statistics 
-* Making some nice plots 
+* simple plots
 
-Pandas immediately didn't work 
+
  
  
